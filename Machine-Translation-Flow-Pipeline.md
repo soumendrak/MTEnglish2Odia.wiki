@@ -19,8 +19,3 @@ Crawler             |
 Domain              | Business level like Healthcare, IT, Tourism, Religious text, etc.
 POS tags            | Part of speech tags like Noun, Verb etc.
 NER                 | Named Entity Recognition like Person, Organization, Place, etc.
-
-## Ingestion
-Inserting parallel pairs to create the Machine Learning model. You can checkout the following diagram for the entire flow of the Ingestion pipeline.
-
-![Ingestion Pipeline](img/Ingestion_pipeline.png)
