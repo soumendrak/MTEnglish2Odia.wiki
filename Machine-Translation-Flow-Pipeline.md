@@ -23,4 +23,4 @@ NER                 | Named Entity Recognition like Person, Organization, Place,
 ## Ingestion
 Inserting parallel pairs to create the Machine Learning model. You can checkout the following diagram for the entire flow of the Ingestion pipeline.
 
-![Ingestion Pipeline](/img/Ingestion_pipeline.png)
+![Ingestion Pipeline](img/Ingestion_pipeline.png)
